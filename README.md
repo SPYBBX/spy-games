@@ -1,6 +1,6 @@
-# Games for SPY Launcher
+# Games for Spy Launcher
 
-**[Download the launcher](../../releases/latest/download/SPY-Launcher-Setup.exe)** (Windows 10 or 11, 64 bit)
+**[Download the launcher](../../releases/latest/download/Spy-Launcher-Setup.exe)** (Windows 10 or 11, 64 bit)
 
 1. Open the downloaded file. It installs for you only and needs no administrator.
 2. Choose a game and press Install. Updates come by themselves.
